@@ -1,169 +1,224 @@
 {
   "basics": {
-    "name": "John Doe",
-    "label": "Junior Full Stack Developer",
+    "name": "Maxime Sabbadini",
+    "label": "Développeur Web & Mobile",
     "image": "/me_avatar.jpg",
-    "email": "john.doe@example.com",
-    "phone": "+1 555-555-5555",
+    "email": "maxime.sabbadini@iclouc.com",
+    "phone": "06 69 12 42 45",
     "url": "https://johndoe.dev",
-    "summary": "Junior Full Stack Developer with a passion for building web applications. Currently seeking opportunities to further develop my skills in a professional setting.",
+    "summary": "Passionné par la création et le développement de projets web, je m’investis pleinement dans mon travail et suis constamment à la recherche de nouvelles opportunités pour me perfectionner et découvrir de nouveaux langages. Titulaire d’un diplôme de Développeur d’application – JavaScript React et fort de 2 ans d’expérience, je suis à la recherche d’un poste dans le Var ou en full remote, afin de mettre en pratique mes compétences tout en continuant à apprendre et à évoluer.",
     "theme": "default",
     "location": {
       "address": "",
-      "postalCode": "10001",
-      "city": "Auckland",
-      "countryCode": "NZ",
-      "region": "New Zealand"
+      "postalCode": "83300",
+      "city": "Draguignan",
+      "countryCode": "FR",
+      "region": "France"
     },
     "profiles": [
       {
         "network": "LinkedIn",
-        "username": "john-doe",
-        "url": "https://linkedin.com/in/john-doe"
-      },
-      {
-        "network": "X",
-        "username": "john-doe",
-        "url": "https://x.com/john-doe"
+        "username": "maxime-sabbadini-372246203",
+        "url": "https://www.linkedin.com/in/maxime-sabbadini-372246203/"
       },
       {
         "network": "GitHub",
-        "username": "johndoe",
-        "url": "https://github.com/johndoe"
+        "username": "MSabbadini",
+        "url": "https://github.com/Msabbadini"
+      },
+      {
+        "network": "Cv",
+        "username": "Maxime Sabbadini",
+        "url": "https://maxime-sabbadini.fr/CV_Sabbadini_Maxime.pdf"
+      },
+      {
+        "network": "Tree",
+        "username": "Bilan de compétences",
+        "url": "https://maxime-sabbadini.fr/Maxime_Sabbadini_Developpeur_WEB_Mobile.pdf"
       }
     ]
   },
   "work": [
     {
-      "name": "Tech Startup",
-      "position": "Junior Web Developer",
-      "location_type": "On site",
-      "location": "Auckland, New Zealand",
-      "url": "https://techstartup.com",
-      "startDate": "2024-01-01",
-      "endDate": null,
-      "summary": "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs.",
+      "name": "TSL Business",
+      "position": "Testeur Logiciel",
+      "location_type": "Mixte",
+      "location": "Mouans-Sartoux, France",
+      "url": "https://tslbusiness.com/",
+      "startDate": "2025-04-01",
+      "enDate": null,
+      "summary": "Testeur logiciel pour une entreprise de développement de logiciels de gestion. Test des fonctionnalités développées par l'équipe de développement, identification et signalement des bugs, rédaction de rapports",
+      "highlights": [
+        "Amélioration de la qualité du logiciel en identifiant et en signalant les bugs"
+      ],
+      "responsibilities": [
+        "Test des fonctionnalités développées par l'équipe de développement",
+        "Identification et signalement des bugs",
+        "Rédaction de rapports de test détaillés",
+        "Collaboration avec l'équipe de développement pour résoudre les problèmes identifiés",
+        "Mise en place de tests automatisés pour les fonctionnalités critiques et eviter les régressions"
+      ],
+      "achievements": [
+        "Identification et signalement de plusieurs bugs critiques, contribuant à l'amélioration de la qualité du logiciel",
+        "Rédaction de rapports de test détaillés, facilitant la compréhension des problèmes identifiés par l'équipe de développement",
+        "Collaboration efficace avec l'équipe de développement pour résoudre les problèmes identifiés, contribuant à la livraison de logiciels"
+      ],
+      "skills": [
+        "Testing",
+        "Bug Reporting",
+        "Test Automation",
+        "JavaScript",
+        "MochaJS",
+        "Git",
+        "Testmo"
+     ]
+    },
+    {
+      "name": "Jobbiz Intérim",
+      "position": "Développeur FullStack & Mobile",
+      "location_type": "Full Remote",
+      "location": "Fort De France, Martinique",
+      "url": "https://www.jobbiz.fr/",
+      "startDate": "2022-06-01",
+      "endDate": "2024-06-01",
+      "summary": "Développement d'applications web et mobiles pour les intérimaires ainsi que les entreprises clientes. Refonte et intégration des fonctionnalités correspondant au besoin des clients.",
       "highlights": [
         "Improved website performance by optimizing code"
       ],
       "responsibilities": [
-        "Collaborated with senior developers to design and implement web applications using modern JavaScript frameworks.",
-        "Assisted in debugging and optimizing front-end code to ensure smooth user experiences.",
-        "Participated in code reviews and contributed to improving coding standards within the team."
+        "Mettre en place une solution pour les intérimaires afin de faciliter la recherche de missions ainsi qu'une autonomie dans la gestion de leur travail",
+        "Mettre en place une solution pour les entreprises afin de faciliter la recherche de candidats et la gestion de leur intérimaires ainsi que la gestion de leurs missions",
+        "Mettre en place un portail de connexion unique pour les intérimaires et les entreprises",
+        "Mettre en place une solution pour l'administrateur afin de gérer les intérimaires, les entreprises et les missions"
       ],
       "achievements": [
-        "Developing and maintaining web applications using JavaScript, HTML, and CSS. Collaborating with the team to implement new features and fix bugs."
+        "Création et déploiement des structures pour les intérimaires et les entreprises",
+        "Développement des fonctionnalités dédiées aux intérimaires et aux entreprises",
+        "Implémentation d’un portail de connexion unique pour tous les utilisateurs",
+        "Conception d’une solution de gestion pour l’administrateur",
+        "Développement de l’application mobile (iOS et Android) pour intérimaires et entreprises",
+        "Mise en place de l’infrastructure backend",
+        "Automatisation des tâches récurrentes"
       ],
       "skills": [
         "React",
         "Tailwind",
-        "GitHub"
+        "GitHub",
+        "Git",
+        "Flutter",
+        "MongoDB",
+        "Jira",
+        "Node"
       ]
     },
     {
-      "name": "Innovative Solutions",
-      "position": "Junior Software Developer",
-      "location_type": "Hybrid",
-      "location": "Wellington, New Zealand",
-      "url": "https://innovativesolutions.com",
-      "startDate": "2022-06-01",
-      "endDate": "2023-06-01",
-      "summary": "Assisting in the development and maintenance of software applications using Python and Django. Collaborating with cross-functional teams to ensure quality and timely delivery of software solutions.",
+      "name": "Lionel Thibaud",
+      "position": "Développeur Web",
+      "location_type": "Présentiel",
+      "location": "Fréjus, France",
+      "url": "https://www.google.com/search?q=Lionel%20Thibaud&sourceid=chrome&ie=UTF-8&zx=1738773318556&no_sw_cr=1",
+      "startDate": "2021-06-01",
+      "endDate": "2021-07-01",
+      "summary": "Développement d'un site vitrine pour un client. Intégration des maquettes et des fonctionnalités demandées par le client.",
       "highlights": [
-        "Contributed to a major project that streamlined internal workflows, improving efficiency by 30%"
+        "Mettre en place un site vitrine pour un artisan"
       ],
       "responsibilities": [
-        "Developed and maintained backend services using Python and Django.",
-        "Worked closely with front-end developers to integrate user-facing elements with server-side logic.",
-        "Participated in daily stand-ups and bi-weekly sprint planning meetings to ensure alignment with project goals."
+        "Développement du site vitrine",
+        "Intégration des maquettes",
+        "Développement des fonctionnalités demandées par le client"
       ],
       "achievements": [
-        "Successfully implemented a feature that enhanced user authentication, improving security measures."
+        "Création et déploiement du site vitrine sous WordPress",
+        "Intégration des maquettes fournies par le client",
+        "Développement des fonctionnalités demandées par le client"
       ],
       "skills": [
-        "Python",
-        "Django",
-        "SQL",
+        "HTML",
+        "CSS",
+        "Php",
+        "WordPress",
         "Git"
       ]
     },
     {
-      "name": "Web Agency",
-      "position": "Intern Web Developer",
-      "location_type": "Remote",
-      "location": "Sydney, Australia",
-      "startDate": "2022-06-01",
-      "endDate": "2022-12-01",
-      "summary": "Assisted in developing client websites and applications. Gained hands-on experience with front-end and back-end technologies.",
+      "name": "",
+      "position": "Employée Polyvalent",
+      "location_type": "",
+      "location": "France",
+      "startDate": "2011-07-01",
+      "endDate": "2020-09-01",
+      "summary": "Multitâches, polyvalence et adaptabilité au sein de diverses entreprises.( Amazon, DGF, Leclerc, Carrefour, ...)",
       "highlights": [
-        "Completed several client projects successfully"
+        "Diverses expériences professionnelles"
       ],
-      "skills": [
-        "HTML",
-        "CSS"
-      ]
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "Local Coding Club",
-      "position": "Volunteer",
-      "url": "https://codingclub.com/",
-      "startDate": "2021-01-01",
-      "endDate": "2022-01-01",
-      "summary": "Helped organize coding workshops and mentored new members.",
-      "highlights": [
-        "Awarded 'Volunteer of the Month'"
+      "achievements": [
+        "Gestion des commandes",
+        "Satisfaction client maximale par un service rapide et efficace",
+        "Gestion des stocks",
+        "Gestion de Caisse",
+        "Gestion de Parc de location de véhicules"
       ]
     }
   ],
   "education": [
     {
-      "institution": "State University",
-      "url": "https://stateuniversity.edu",
-      "area": "Computer Science",
-      "studyType": "Bachelor",
-      "startDate": "2018-09-01",
-      "endDate": "2022-05-01",
-      "score": "3.8",
-      "courses": [
-        "CS101 - Introduction to Computer Science",
-        "CS102 - Data Structures"
-      ]
+      "institution": "OpenClassroom",
+      "url": "https://openclassrooms.com/fr/",
+      "area": "Développeur Application - JavaScript React ",
+      "studyType": "Bac +3/+4 (RNCP niveau 6)",
+      "startDate": "2022-06-01",
+      "endDate": "2024-06-01"
     },
     {
-      "institution": "Tech Institute",
-      "url": "https://techinstitute.edu",
-      "area": "Software Engineering",
-      "studyType": "Master",
+      "institution": "Greta du Var",
+      "url": "https://forpro-paca.com/GRETA-du-Var.html",
+      "area": "Développeur Web & Mobile",
+      "studyType": "BTS",
       "startDate": "2020-09-01",
-      "endDate": "2022-12-01",
-      "score": "3.9",
-      "courses": [
-        "SE201 - Advanced Software Development",
-        "SE202 - Software Architecture and Design"
-      ]
+      "endDate": "2021-10-01"
     },
     {
-      "institution": "City College",
-      "url": "https://citycollege.edu",
-      "area": "Information Technology",
-      "studyType": "Associate Degree",
-      "startDate": "2017-01-01",
-      "endDate": "2019-12-01",
-      "score": "3.7",
-      "courses": [
-        "IT101 - Networking Fundamentals",
-        "IT102 - Database Management Systems"
-      ]
+      "institution": "Lycée Maurice Genevoix, Ingré",
+      "url": "https://www.education.gouv.fr/annuaire/45147/ingre/lycee/0451483t/lycee-polyvalent-maurice-genevoix.html",
+      "area": "Bac Pro SEN",
+      "studyType": "Bac Pro",
+      "startDate": "2008-09-04",
+      "endDate": "2011-07-04"
+    },
+    {
+      "institution": "Lycée Maurice Genevoix, Ingré",
+      "url": "https://www.education.gouv.fr/annuaire/45147/ingre/lycee/0451483t/lycee-polyvalent-maurice-genevoix.html",
+      "area": "BEP SEID",
+      "studyType": "BEP",
+      "startDate": "2008-09-04",
+      "endDate": "2011-07-04"
     }
   ],
   "certificates": [
     {
-      "name": "Full Stack Web Development",
-      "date": "2023-05-01",
-      "issuer": "Online University",
-      "url": "https://onlineuniversity.com/certificates/fullstack"
+      "name": "Développeur Application - JavaScript React ",
+      "date": "2024-06-01",
+      "issuer": "Bac +3/+4 (RNCP niveau 6) Obtenu",
+      "url": "https://openclassrooms.com/fr/"
+    },
+    {
+      "name": "Développeur Web & Mobile ",
+      "date": "2024-06-01",
+      "issuer": "Bac +2 (RNCP niveau 5) Obtenu",
+      "url": "https://forpro-paca.com/GRETA-du-Var.html"
+    },
+    {
+      "name": "BAC PRO Systeme Electronique Numérique",
+      "date": "2011-06-01",
+      "issuer": "Bac Pro Obtenu",
+      "url": "https://www.education.gouv.fr/annuaire/45147/ingre/lycee/0451483t/lycee-polyvalent-maurice-genevoix.html"
+    },
+    {
+      "name": "BEP SEID ",
+      "date": "2011-06-01",
+      "issuer": "BEP Obtenu",
+      "url": "https://www.education.gouv.fr/annuaire/45147/ingre/lycee/0451483t/lycee-polyvalent-maurice-genevoix.html"
     }
   ],
   "skills": [
@@ -172,23 +227,81 @@
       "level": "Expert",
       "keywords": [
         "Design",
-        "UI"
+        "UI",
+        "Intégration"
       ]
     },
     {
-      "name": "Gitlab",
+      "name": "Flutter",
       "level": "Intermediate",
       "keywords": [
-        "Version Control",
-        "Collaboration",
-        "Source Code"
+        "Développement Mobile",
+        "Cross-Platform",
+        "Dart"
+      ]
+    },
+    {
+      "name": "Python",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "Data Science"
+      ]
+    },
+    {
+      "name": "Django",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "Python Framework"
+      ]
+    },
+    {
+      "name": "Php",
+      "level": "Intermediate",
+      "keywords": [
+        "Web Development",
+        "Backend",
+        "Data Science"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "level": "Intermediate",
+      "keywords": [
+        "Databases",
+        "NoSQL",
+        "Stockage de données",
+        "Backend"
+      ]
+    },
+    {
+      "name": "MochaJS",
+      "level": "Intermediate",
+      "keywords": [
+        "Testing",
+        "JavaScript",
+        "Backend",
+        "Frontend"
+      ]
+    },
+    {
+      "name": "Jira",
+      "level": "Intermediate",
+      "keywords": [
+        "Gestion de Projet",
+        "Sprint",
+        "Agile",
+        "Scrum"
       ]
     },
     {
       "name": "HTML",
       "level": "Intermediate",
       "keywords": [
-        "Web Development",
+        "Développement Web",
         "Frontend"
       ]
     },
@@ -196,9 +309,9 @@
       "name": "CSS",
       "level": "Intermediate",
       "keywords": [
-        "Web Development",
+        "Développement Web",
         "Frontend",
-        "Responsive Design"
+        "Design responsive"
       ]
     },
     {
@@ -271,17 +384,6 @@
       ]
     },
     {
-      "name": "Next.js",
-      "level": "Beginner",
-      "keywords": [
-        "Web Development",
-        "Frontend",
-        "React Framework",
-        "SSR",
-        "Static Generation"
-      ]
-    },
-    {
       "name": "React",
       "level": "Intermediate",
       "keywords": [
@@ -290,11 +392,20 @@
         "JavaScript Library",
         "UI"
       ]
+    },
+    {
+      "name": "Sass",
+      "level": "Intermediate",
+      "keywords": [
+        "Développement Web",
+        "Frontend",
+        "Design responsive"
+      ]
     }
   ],
   "languages": [
     {
-      "language": "English",
+      "language": "Français",
       "fluency": "Native speaker"
     },
     {
@@ -319,46 +430,70 @@
   ],
   "projects": [
     {
-      "name": "Personal Portfolio",
+      "name": "Jobbiz Web",
+      "isActive": true,
+      "description": "Conception de 4 sites web pour une entreprise d'intérim.",
+      "highlights": [
+        "React JS & Tailwind CSS",
+        "Uniquement pour les intérimaires et entreprise"
+      ],
+      "url": "https://www.jobbiz.fr/",
+      "github": "https://github.com/Msabbadini/Jobbiz-Web.git"
+    },
+    {
+      "name": "Jobbiz Mobile",
+      "isActive": true,
+      "description": "Conception de deux application mobile cross-platform pour une entreprise d'intérim.",
+      "highlights": [
+        "Flutter",
+        "Uniquement pour les intérimaires et entreprise"
+      ],
+      "url": "https://linktr.ee/jobbizinterim"
+    },
+    {
+      "name": "Jobbiz Backend",
       "isActive": false,
-      "description": "A personal portfolio website to showcase my projects and skills.",
+      "description": "Mise en place d'un backend pour une entreprise d'intérim.",
       "highlights": [
-        "Built with React and Tailwind CSS",
-        "Includes a blog and contact form"
-      ],
-      "url": "https://johndoe.dev",
-      "github": "https://github.com"
-    },
-    {
-      "name": "Weather App",
-      "isActive": true,
-      "description": "A web application that provides weather information for any location.",
-      "highlights": [
-        "Built with JavaScript and OpenWeatherMap API",
-        "Responsive design"
-      ],
-      "url": "https://weatherapp.com"
-    },
-    {
-      "name": "Task Manager",
-      "isActive": true,
-      "description": "A simple task management app to keep track of daily tasks.",
-      "highlights": [
-        "Built with Node.js and MongoDB",
-        "User authentication and CRUD operations"
+        "Node JS & MongoDB",
+        "Authentification JWT , Gestion des utilisateurs et des missions en CRUD"
       ],
       "url": "https://taskmanager.com",
-      "github": "https://github.com"
+      "github": "https://github.com/Msabbadini/Jobbiz-Web/tree/main/projets/backend"
     },
     {
-      "name": "E-commerce Site",
+      "name": "Lionel Thibaud",
       "isActive": false,
-      "description": "An online store built with Next.js and Stripe for payment processing.",
+      "description": "Site vitrine pour un Artisan dans le domaine de la charpente",
       "highlights": [
-        "Product management and shopping cart functionality",
-        "Secure payment integration"
+        "Mise en place d'un site vitrine sous wordpress",
+        "Automatisation du message des horaires de l’entreprise"
       ],
       "url": "https://ecommerce.com"
+    },
+    {
+      "name": "Lionel Thibaud",
+      "isActive": false,
+      "description": "Site de suivi client et devis pour un Artisan dans le domaine de la charpente",
+      "highlights": [
+        "Création devis avec automatisation selon les informations fournies",
+        "Gestion des informations du client et le suivi des factures ou devis."
+      ],
+      "url": "https://ecommerce.com"
+    },
+    {
+      "name": "Initialisation d'un projet Django",
+      "isActive": false,
+      "description": "Mise en place d'un projet blog Django avec une interface d'administration pour la gestion des articles et comprendre le fonctionnement de Django.",
+      "highlights": [
+        "Mise en place d'un projet Django",
+        "Création d'une interface d'administration pour la gestion des articles",
+        "Mise en place d'une connexion sur le blog pour modérer les articles",
+        "Mise en place de css pour le design du blog"
+      ],
+      "url": "https://ecommerce.com",
+      "github": "https://github.com/Msabbadini/portfolio_cli"
+
     }
   ]
 }
